@@ -1,0 +1,5 @@
+# WORMHOLE PRESS — postEmahh'n composition candidate
+
+[Offline press](https://github.com/the-static-collective/national-treasure/blob/a8d15bf0b3ecd053eb2a7d536e0d3f20c6ab7885/tools/staircase/wormhole.html) is an unsigned local laboratory inspired by TENET 011, not a TENET 011 admission or an implementation of R10/R14. Two distinct recipe addresses, entered deliberately, are canonicalized and sorted, then hashed into a deterministic descendant seed. Neither parent is replaced or canonized. Anyone with two addresses can compose; possession is not proof of solving, consent, identity or authorization. Source puzzle and lineage receipt remain distinct. The receipt contains no solution, user identifier or location.
+
+Future gate: adapt an explicitly shared receipt into a GrO HOLD using the existing native contract, verify exact source bytes and parentage, and require local admission independently. Do not create a parallel game ledger or silently treat the prototype as a signed world-seed. No backend or deployment introduced.
